@@ -1,0 +1,9 @@
+build-*/
+*.user
+*.o
+*.exe
+debug/
+release/
+.qmake.stash
+Makefile
+*.autosave
